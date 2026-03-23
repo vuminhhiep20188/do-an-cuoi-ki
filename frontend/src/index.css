@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  background-color: #FAF8F4;
+  color: #1C1816;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ── Ant Design overrides for luxury aesthetic ────────────────── */
+
+/* Remove default border-radius */
+.ant-btn,
+.ant-input,
+.ant-input-affix-wrapper,
+.ant-select-selector,
+.ant-drawer-content,
+.ant-modal-content {
+  border-radius: 0 !important;
+}
+
+/* Input styling */
+.ant-input,
+.ant-input-affix-wrapper {
+  border-color: #E8DDD0 !important;
+  background: #FFFFFF !important;
+  font-size: 13px;
+  color: #1C1816;
+}
+.ant-input:focus,
+.ant-input-affix-wrapper-focused {
+  border-color: #7A756F !important;
+  box-shadow: none !important;
+}
+
+/* Select styling */
+.ant-select-selector {
+  border-color: #E8DDD0 !important;
+  background: #FFFFFF !important;
+  font-size: 12px;
+}
+.ant-select-focused .ant-select-selector {
+  border-color: #7A756F !important;
+  box-shadow: none !important;
+}
+
+/* Pagination */
+.ant-pagination-item {
+  border-color: #E8DDD0 !important;
+  border-radius: 0 !important;
+}
+.ant-pagination-item-active {
+  background: #1C1816 !important;
+  border-color: #1C1816 !important;
+}
+.ant-pagination-item-active a {
+  color: white !important;
+}
+
+/* Tabs */
+.ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #1C1816 !important;
+}
+.ant-tabs-ink-bar {
+  background: #1C1816 !important;
+}
+
+/* Rate stars */
+.ant-rate-star-full .ant-rate-star-second,
+.ant-rate-star-half .ant-rate-star-first {
+  color: #C19A42 !important;
+}
+
+/* Breadcrumb */
+.ant-breadcrumb-link a {
+  color: #7A756F;
+}
+.ant-breadcrumb-link a:hover {
+  color: #1C1816;
+}
+
+/* Drawer */
+.ant-drawer-header {
+  padding: 20px 24px !important;
+}
+.ant-drawer-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  letter-spacing: 0.05em;
+}
+
+/* Toast override */
+[data-sonner-toast],
+.react-hot-toast > div {
+  border-radius: 0 !important;
+  font-size: 12px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Smooth transitions */
+a, button {
+  transition-property: color, background-color, border-color, opacity, transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200ms;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF8F4;
+}
+::-webkit-scrollbar-thumb {
+  background: #C8C2BB;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9B8671;
+}
